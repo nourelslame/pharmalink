@@ -1,0 +1,13 @@
+2026-06-13 18:14:26:1426 error: Redis error: getaddrinfo ENOTFOUND redis
+2026-06-13 18:41:35:4135 error: [POST] /api/auth/login >> StatusCode:: 500, Message:: secretOrPrivateKey must be an asymmetric key when using RS256
+Error: secretOrPrivateKey must be an asymmetric key when using RS256
+    at module.exports [as sign] (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\node_modules\jsonwebtoken\sign.js:130:22)
+    at signAccessToken (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\utils\jwt.ts:18:14)
+    at Object.loginUser (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\services\auth.service.ts:55:23)
+    at async login (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\controllers\auth.controller.ts:25:18)
+2026-06-13 18:43:40:4340 error: [POST] /api/auth/login >> StatusCode:: 500, Message:: secretOrPrivateKey must be an asymmetric key when using RS256
+Error: secretOrPrivateKey must be an asymmetric key when using RS256
+    at module.exports [as sign] (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\node_modules\jsonwebtoken\sign.js:130:22)
+    at signAccessToken (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\utils\jwt.ts:18:14)
+    at Object.loginUser (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\services\auth.service.ts:55:23)
+    at async login (C:\Users\user\Downloads\PharmaLink\PharmaLink\backend\src\controllers\auth.controller.ts:25:18)
